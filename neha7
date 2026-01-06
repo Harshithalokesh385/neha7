@@ -1,0 +1,11 @@
+cd"url"
+git clone"url"
+cd"url"
+git log
+git tag v1.0
+git push origin v1.0
+git tag v2.0 (address num after git log)
+git push origin v2.0
+git tag
+git show v1.0
+git tag v2.0
